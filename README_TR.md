@@ -37,6 +37,14 @@ Buraya her commit'i değil, gerçekten göstermeye değer yeni işleri koyuyorum
 - **Agent Skill Safety Auditor güvenlik sıkılaştırması** — denetleyici artık symlink takip etmiyor; böylece hedef skill ağacının dışındaki dosyalara taşan inceleme riskini azaltıyor. [Denetleyiciyi aç →](https://github.com/alptugharun/agent-skill-safety-auditor)
 > Bu alanı bilinçli olarak kısa tutuyorum. Contribution grafiği yeşilsin diye değil, gerçekten anlamlı bir şey çıktığında güncelleniyor.
 
+### 🔬 İNCELEMEDEKİ ÇALIŞMA — 29 KASIM 2026
+
+**Tek Pinterest konusu. Yedi farklı öğretici görev. Kopyala-yapıştır Pin serisi yok.**
+
+Sentetik puanlama örneğinden yedi farklı eğitici Pin brief'i çıkaran bir akışı inceliyorum: genel bakış, anahtar kelime anlatımı, kontrol listesi, karşılaştırma, sezon planı, arama odaklı uygulama ve görsel keşif. Her fikirde ayrı öğretim amacı, konuyla eşleşen rehber ve ölçüm planı var.
+
+**Durum: incelemede, henüz yayımlanmış özellik değil.** Gerçek Pinterest trend araştırması, hazırlanmış görseller, canlı Pin, trafik veya müşteri sonucu iddia etmiyorum. [Örneği incele, somut geri bildirim bırak — PR #279](https://github.com/alptugharun/ai-social-media-toolkit/pull/279).
+
 ### 🛡 GÜVEN & DOĞRULAMA ÖZETİ
 
 - **19 kurulabilir Agent Skill**: her biri için sıfırdan kullanım rehberi, ortak creator context temeli ve gelecekte rehbersiz skill eklenmesini engelleyen test sözleşmesi var.

@@ -37,6 +37,14 @@ These are the newest changes worth showing — not every maintenance commit:
 - **Agent Skill Safety Auditor hardening** — the scanner now refuses to follow symlinks during audits, reducing the chance of inspecting files outside the intended skill tree. [See the auditor →](https://github.com/alptugharun/agent-skill-safety-auditor)
 > I keep this section intentionally small. It changes when something meaningful ships, not when the contribution graph needs another green square.
 
+### 🔬 OPEN WORKBENCH — 29 NOV 2026
+
+**One Pinterest topic. Seven distinct teaching jobs. No copy-paste Pin series.**
+
+I'm reviewing a reproducible, *synthetic* example that turns a scored content idea into seven different educational Pin briefs: overview, keyword lesson, checklist, comparison, seasonal planning, search-led walkthrough and visual discovery. Each concept has its own learning goal, matching guide destination and measurement plan.
+
+**Status: in review, not shipped.** No real Pinterest search trends, rendered artwork, live Pins, traffic results or customer outcomes are claimed. [Inspect the example and leave concrete feedback in PR #279](https://github.com/alptugharun/ai-social-media-toolkit/pull/279).
+
 ### 🛡 TRUST & VERIFICATION SNAPSHOT
 
 - **19 installable Agent Skills** with a beginner guide for every skill, a shared context foundation and contract tests that fail if future skills ship without documentation.
